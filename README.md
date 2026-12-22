@@ -34,6 +34,10 @@ O comando termina com código 1 se algo falhar, então serve para barrar uma pub
 
 Cada uma também roda sozinha: `node checagens/links.js <url>`.
 
+## Resultado em uso
+
+No [SmartCheckout](https://github.com/nicolas9alves/smartcheckout), apontou contraste baixo, campos de login sem rótulo e uma fonte bloqueada pela política de segurança do próprio site. Os três foram corrigidos.
+
 ## Instalar
 
 Precisa do Node 22 ou mais novo.
