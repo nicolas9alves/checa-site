@@ -1,0 +1,5 @@
+{ "rotas": [
+  { "caminho": "/api/ping", "campos": { "ok": true, "versao": "*" } },
+  { "caminho": "/api/usuarios", "campos": { "usuarios[1].nome": "Beto" } },
+  { "caminho": "/api/inexistente", "status": 404 }
+] }

@@ -1,0 +1,16 @@
+{
+  "name": "checa-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checagens automáticas de sites: acessibilidade, links, responsividade, desempenho, formulários e login.",
+  "license": "MIT",
+  "scripts": {
+    "exemplo": "node exemplo/servidor.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.0"
+  }
+}
