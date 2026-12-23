@@ -77,10 +77,6 @@ São 18 testes. Eles sobem um site de exemplo com defeitos plantados e conferem 
 - O desempenho é medido na sua máquina e na sua rede. Serve para comparar versões, não como nota oficial.
 - Fora a de links, as checagens olham só a página informada.
 
-## Uso de IA
-
-O código foi escrito com o Claude Code, sob minha direção.
-
 ## Autor
 
 Nícolas Alves. Licença [MIT](LICENSE).
